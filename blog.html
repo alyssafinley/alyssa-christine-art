@@ -3,100 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Atelier — where pixels meet the canvas</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Commissions | Alyssa Christine Art</title>
     <meta
       name="description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Commission an original hand-drawn colored-pencil pet portrait."
     />
     <meta name="robots" content="index, follow" />
     <meta
       property="og:title"
-      content="Atelier — where pixels meet the canvas"
+      content="Commissions | Alyssa Christine Art"
     />
     <meta
       property="og:description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Commission an original hand-drawn colored-pencil pet portrait."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/og-card.png" />
+    <meta property="og:image" content="./3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Atelier — where pixels meet the canvas"
+      content="Commissions | Alyssa Christine Art"
     />
     <meta
       name="twitter:description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Commission an original hand-drawn colored-pencil pet portrait."
     />
-    <meta name="twitter:image" content="assets/og-card.png" />
-    <link
-      rel="preload"
-      href="fonts/google-slackey-N0bV2SdQO-5yM0-dGlNQJA.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin=""
-    />
-    <style>
-      html.light {
-        background: #ffffff;
-        color: #1f2937;
-        color-scheme: light;
-      }
-      html.dark {
-        background: #030712;
-        color: #f3f4f6;
-        color-scheme: dark;
-      }
-    </style>
-    <script>
-      (function () {
-        var storageKey = "swebsy:color-mode";
-        var defaultMode = "light";
-        var root = document.documentElement;
-        function normalize(mode) {
-          return mode === "light" || mode === "dark" || mode === "system"
-            ? mode
-            : null;
-        }
-        function readStoredMode() {
-          try {
-            return normalize(
-              window.localStorage && window.localStorage.getItem(storageKey)
-            );
-          } catch (_) {
-            return null;
-          }
-        }
-        function systemMode() {
-          return window.matchMedia &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches
-            ? "dark"
-            : "light";
-        }
-        function resolve(mode) {
-          return mode === "system" ? systemMode() : mode;
-        }
-        var resolved = resolve(readStoredMode() || defaultMode);
-        root.classList.remove("light", "dark");
-        root.classList.add(resolved);
-        root.style.colorScheme = resolved;
-      })();
-    </script>
-    <link rel="stylesheet" href="./css/styles.a4dedc014b.css" />
+    <meta name="twitter:image" content="./3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp" />
+    <link rel="stylesheet" href="./styles.a4dedc014b.css" />
+    <link rel="stylesheet" href="./site.css" />
   </head>
-  <body id="iubs-2-2" class="dark:bg-red-950 bg-red-200">
+  <body>
     <div id="i07mzv" class="md:p-12 container">
       <div id="iwr9f-3-2">
         <nav
           data-navbar-collapse-on="sm"
           data-swebsy-block-id="social-navbar"
-          data-swebsy-block='{"tags":["navigation"],"description":"Responsive studio navbar with an illustrated wordmark, page links, and Instagram and Bluesky icon buttons.","quality":3,"title":"Links with social icons"}'
+          data-swebsy-block='{"tags":["navigation"],"description":"Responsive artist navigation with a wordmark and page links.","quality":3,"title":"Artist navigation"}'
           id="i2ux-3-2"
           class="navbar navbar-expand-sm sm:my-6 xl:my-12"
         >
           <div data-navbar-part="container" id="i9ok-3-2" class="container">
             <a
-              href="index.html"
+              href="./index.html#home"
               data-navbar-part="brand"
               id="i97r-4-4"
               class="navbar-brand me-12"
@@ -107,7 +56,7 @@
                 data-icon-label=""
                 aria-hidden="true"
                 id="i7a74d-2-4"
-                class="size-15 [--icon-stroke:2] inline-flex items-center leading-none mr-2"
+                class="size-8 [--icon-stroke:2] inline-flex items-center leading-none mr-2"
                 ><svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="100%"
@@ -132,7 +81,7 @@
                     r=".5"
                     fill="currentColor"
                   /></svg></span
-              ><b id="igk668-2-4">atelier<br id="i42fic-2-4" />studio</b></a
+              ><b id="igk668-2-4">Alyssa Christine<br id="i42fic-2-4" />Art</b></a
             >
             <div id="i67so-3-2" class="ms-auto sm:order-1">
               <a
@@ -236,23 +185,33 @@
                 class="navbar-nav ms-auto me-5"
               >
                 <li id="iv3jnk-2" class="nav-item">
-                  <a href="./index.html" id="ih90o-3-2" class="nav-link"
-                    >studio</a
+                  <a href="./index.html#home" id="ih90o-3-2" class="nav-link"
+                    >Home</a
                   >
                 </li>
                 <li id="ij35c4-2" class="nav-item">
-                  <a href="./about.html" id="iws8l-3-2" class="nav-link"
-                    >about</a
+                  <a href="./index.html#gallery" id="iws8l-3-2" class="nav-link"
+                    >Gallery</a
                   >
                 </li>
                 <li id="iebv6t-2" class="nav-item">
                   <a
-                    href="./blog.html"
+                    href="./about.html"
                     id="izgvi-3-2"
+                    class="nav-link"
+                    >About</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    href="./blog.html"
                     class="nav-link active"
                     aria-current="page"
-                    >journal</a
+                    >Commissions</a
                   >
+                </li>
+                <li class="nav-item">
+                  <a href="./index.html#contact" class="nav-link">Contact</a>
                 </li>
               </ul>
             </div>
@@ -262,143 +221,66 @@
           id="iwq9r-3-2"
           class="md:m-12 lg:m-24 m-6 text-5xl md:text-6xl dark:text-muted"
         >
-          journal
+          Commissions
         </h1>
       </div>
-      <div
-        id="i6tju-4-2"
-        data-swebsy-block-id="journal-entry"
-        data-swebsy-block='{"tags":["blog","gallery"],"description":"Bordered studio-journal article with a date, oversized heading, long-form copy, and a two-image editorial grid.","quality":2,"title":"Journal entry with two photos"}'
-        class="border-red-800 p-4 md:p-12 lg:p-20 xl:p-30 2xl:p-40 md:mt-12 lg:mt-24 xl:mt-36 m-6"
-      >
-        <p id="ivcjxf">March 08, 2026</p>
-        <h2 id="ixfnv8">Notes from the studio</h2>
-        <p id="i74b6j-2">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
-        <p id="i74b6j-2-3">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
-        <div id="i9pj3j" class="row mb-6">
-          <div id="im5juj" class="col-6">
-            <img
-              alt=""
-              src="assets/5726c666-5973-4a61-b9ec-b7cfe9facd7d.webp"
-              id="ihc00g"
-            />
-          </div>
-          <div id="i4a3pf" class="col-6">
-            <img
-              alt=""
-              src="assets/e8146e0e-5781-44fc-a61f-31a57a275fde.webp"
-              id="ic07sr"
-            />
-          </div>
+      <div id="commissions">
+        <div
+          id="i6tju-4-2"
+          data-swebsy-block-id="commission-pricing"
+          data-swebsy-block='{"tags":["commission","pricing"],"description":"Portrait sizes and current commission prices.","quality":2,"title":"Commission prices"}'
+          class="border-red-800 p-4 md:p-12 lg:p-20 xl:p-30 2xl:p-40 md:mt-12 lg:mt-24 xl:mt-36 m-6"
+        >
+          <h2 id="ixfnv8">Portrait sizes and prices</h2>
+          <p>Original colored-pencil pet portraits, drawn by hand.</p>
+          <table class="commission-prices">
+            <thead>
+              <tr>
+                <th scope="col">Portrait size</th>
+                <th scope="col">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>5 × 7 inches</td>
+                <td>$175</td>
+              </tr>
+              <tr>
+                <td>8 × 10 inches</td>
+                <td>$275</td>
+              </tr>
+              <tr>
+                <td>10 × 12 inches</td>
+                <td>$350</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <p id="i74b6j-2-2">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
-      </div>
-      <div
-        id="i6tju-4-2-2"
-        class="border-red-800 p-4 md:p-12 lg:p-20 xl:p-30 2xl:p-40 md:mt-12 lg:mt-24 xl:mt-36 m-6"
-      >
-        <p id="itrknm">March 08, 2026</p>
-        <h2 id="i5ys1n">Notes from the studio</h2>
-        <p id="i74b6j-2-4">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
-        <p id="i74b6j-2-3-2">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
-        <div id="iv4crg" class="row mb-6">
-          <div id="imcdno" class="col-12 mb-4">
-            <img
-              alt=""
-              src="assets/dfb5ea3a-eab0-413c-93b4-adcdf4290c4e.webp"
-              id="ia85im"
-            />
-          </div>
-          <div id="ixcp3x" class="col-12">
-            <img
-              alt=""
-              src="assets/9ed68431-a32d-4fbf-8b2e-d5a839abac6e.webp"
-              id="ijnlzx"
-            />
-          </div>
+        <div
+          id="i6tju-4-2-2"
+          class="border-red-800 p-4 md:p-12 lg:p-20 xl:p-30 2xl:p-40 md:mt-12 lg:mt-24 xl:mt-36 m-6"
+        >
+          <h2 id="i5ys1n">Commission enquiries</h2>
+          <p class="commission-note">Contact details will be added here.</p>
         </div>
-        <p id="i74b6j-2-2-2">
-          Atelier North is keeping a working journal for studies, materials, and
-          small decisions from the studio floor. Current notes follow layered
-          sketches, surface tests, and the practical rhythm behind finished
-          pieces. Expect cropped details, short process reflections, and
-          observations gathered while new work moves from first marks to final
-          presentation.
-        </p>
       </div>
-      <div id="igipo-3-2">
+      <div id="contact">
         <div
           data-swebsy-block-id="contact-cta"
-          data-swebsy-block='{"tags":["cta","contact"],"description":"Bold bordered contact CTA with a large work-with-me heading and prominent studio email address.","quality":2,"title":"Bordered email call"}'
+          data-swebsy-block='{"tags":["cta","contact"],"description":"A bordered contact section with a prominent heading.","quality":2,"title":"Contact"}'
           id="i6tju-2-3-2"
           class="dark:bg-red-900 bg-danger-light border-red-800 xl:mt-24 mt-6 p-4 xl:p-24 dark:text-muted"
         >
-          <h1 id="io77h-3-2" class="md:text-5xl text-2xl">work with me</h1>
+          <h1 id="io77h-3-2" class="md:text-5xl text-2xl">Contact</h1>
           <p id="ikelu-3-2" class="text-lg lg:text-3xl">
-            email: hello@ateliernorth.studio
+            Contact details will be added here.
           </p>
         </div>
         <p id="iclu7-3-2" class="my-8 xl:my-24 dark:text-muted">
-          Atelier North © 2026
+          Alyssa Christine Art © 2026
         </p>
       </div>
     </div>
+  <script src="./swebsy-components.afcbae0931.js" defer></script>
   </body>
-  <script src="./js/swebsy-components.afcbae0931.js" defer></script>
-  <a
-    href="https://swebsy.com?utm_source=badge&utm_medium=referral"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="swebsy-badge"
-    aria-label="Made with Swebsy"
-    ><svg
-      class="swebsy-badge-mark"
-      width="14"
-      height="14"
-      viewBox="0 0 128 128"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <path class="swebsy-badge-mark-outer" d="M128 64L0 0L0 128L128 64Z" />
-      <path
-        class="swebsy-badge-mark-inner"
-        d="M75 63.5L26 39L26 88L75 63.5Z"
-      /></svg
-    ><span class="swebsy-badge-text">Swebsy</span></a
-  >
 </html>

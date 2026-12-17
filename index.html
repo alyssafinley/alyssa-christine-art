@@ -3,108 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Atelier — where pixels meet the canvas</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Alyssa Christine Art | Colored-pencil pet portraits</title>
     <meta
       name="description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Original colored-pencil pet portraits, drawn by hand."
     />
     <meta name="robots" content="index, follow" />
     <meta
       property="og:title"
-      content="Atelier — where pixels meet the canvas"
+      content="Alyssa Christine Art | Colored-pencil pet portraits"
     />
     <meta
       property="og:description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Original colored-pencil pet portraits, drawn by hand."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/og-card.png" />
+    <meta property="og:image" content="./3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Atelier — where pixels meet the canvas"
+      content="Alyssa Christine Art | Colored-pencil pet portraits"
     />
     <meta
       name="twitter:description"
-      content="Showcase your work in a clean, gallery-inspired layout designed to let your art speak first."
+      content="Original colored-pencil pet portraits, drawn by hand."
     />
-    <meta name="twitter:image" content="assets/og-card.png" />
-    <link
-      rel="preload"
-      href="fonts/google-slackey-N0bV2SdQO-5yM0-dGlNQJA.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin=""
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css"
-    />
-    <script
-      src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js"
-      defer
-    ></script>
-    <style>
-      html.light {
-        background: #ffffff;
-        color: #1f2937;
-        color-scheme: light;
-      }
-      html.dark {
-        background: #030712;
-        color: #f3f4f6;
-        color-scheme: dark;
-      }
-    </style>
-    <script>
-      (function () {
-        var storageKey = "swebsy:color-mode";
-        var defaultMode = "light";
-        var root = document.documentElement;
-        function normalize(mode) {
-          return mode === "light" || mode === "dark" || mode === "system"
-            ? mode
-            : null;
-        }
-        function readStoredMode() {
-          try {
-            return normalize(
-              window.localStorage && window.localStorage.getItem(storageKey)
-            );
-          } catch (_) {
-            return null;
-          }
-        }
-        function systemMode() {
-          return window.matchMedia &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches
-            ? "dark"
-            : "light";
-        }
-        function resolve(mode) {
-          return mode === "system" ? systemMode() : mode;
-        }
-        var resolved = resolve(readStoredMode() || defaultMode);
-        root.classList.remove("light", "dark");
-        root.classList.add(resolved);
-        root.style.colorScheme = resolved;
-      })();
-    </script>
-    <link rel="stylesheet" href="./css/styles.a4dedc014b.css" />
+    <meta name="twitter:image" content="./3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp" />
+    <link rel="stylesheet" href="./styles.a4dedc014b.css" />
+    <link rel="stylesheet" href="./site.css" />
   </head>
-  <body id="iubs" class="dark:bg-red-950 bg-red-200">
+  <body id="home">
     <div id="i7vqes" class="md:p-12 container">
       <div id="iwr9f">
         <nav
           data-navbar-collapse-on="sm"
           data-swebsy-block-id="social-navbar"
-          data-swebsy-block='{"tags":["navigation"],"description":"Responsive studio navbar with an illustrated wordmark, page links, and Instagram and Bluesky icon buttons.","quality":3,"title":"Links with social icons"}'
+          data-swebsy-block='{"tags":["navigation"],"description":"Responsive artist navigation with a wordmark and page links.","quality":3,"title":"Artist navigation"}'
           id="i2ux"
           class="navbar navbar-expand-sm sm:my-6 xl:my-12"
         >
           <div data-navbar-part="container" id="i9ok" class="container">
             <a
-              href="index.html"
+              href="./index.html#home"
               data-navbar-part="brand"
               id="i97r-4"
               class="navbar-brand me-12"
@@ -115,7 +56,7 @@
                 data-icon-label=""
                 aria-hidden="true"
                 id="i7a74d-2"
-                class="size-15 [--icon-stroke:2] inline-flex items-center leading-none mr-2"
+                class="size-8 [--icon-stroke:2] inline-flex items-center leading-none mr-2"
                 ><svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="100%"
@@ -140,7 +81,7 @@
                     r=".5"
                     fill="currentColor"
                   /></svg></span
-              ><b id="igk668-2">atelier<br id="i42fic-2" />studio</b></a
+              ><b id="igk668-2">Alyssa Christine<br id="i42fic-2" />Art</b></a
             >
             <div id="i67so" class="ms-auto sm:order-1">
               <a
@@ -245,18 +186,24 @@
               >
                 <li id="ivvxj" class="nav-item">
                   <a
-                    href="./index.html"
+                    href="./index.html#home"
                     id="ih90o"
                     class="nav-link active"
                     aria-current="page"
-                    >studio</a
+                    >Home</a
                   >
                 </li>
                 <li id="ihcyd" class="nav-item">
-                  <a href="./about.html" id="iws8l" class="nav-link">about</a>
+                  <a href="./index.html#gallery" id="iws8l" class="nav-link">Gallery</a>
                 </li>
                 <li id="i608x" class="nav-item">
-                  <a href="./blog.html" id="izgvi" class="nav-link">journal</a>
+                  <a href="./about.html" id="izgvi" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                  <a href="./blog.html" class="nav-link">Commissions</a>
+                </li>
+                <li class="nav-item">
+                  <a href="./index.html#contact" class="nav-link">Contact</a>
                 </li>
               </ul>
             </div>
@@ -266,15 +213,14 @@
           id="iwq9r"
           class="md:m-12 lg:m-24 m-6 text-5xl md:text-6xl dark:text-muted"
         >
-          works
+          Alyssa Christine Art
         </h1>
       </div>
       <p id="ij0eaj" class="mx-auto 2xl:max-w-7xl xl:text-2xl">
-        Atelier North is a one-person studio for illustration and painting. I
-        make commissioned pieces, editorial work and small-run prints, finished
-        by hand and made to last.
+        Original colored-pencil pet portraits, drawn by hand.
       </p>
-      <div
+      <div id="gallery">
+        <div
         data-swebsy-block-id="bordered-lightbox-gallery"
         data-swebsy-block='{"tags":["gallery","lightbox","portfolio"],"description":"Bordered responsive art gallery with a mixed-width masonry-style grid of linked lightbox images.","quality":4,"title":"Bordered photo mosaic"}'
         id="i6tju"
@@ -295,8 +241,8 @@
                 id="is0cg-7"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp"
+                  src="./3cd30551-f58e-49a4-99fb-fb0cab51fc86.webp"
+                  alt="Portfolio artwork placeholder"
                   id="ihdbv"
                   class="w-full h-auto"
               /></a>
@@ -309,8 +255,8 @@
                 id="is0cg-4"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/81765af6-3c91-497b-a5e7-68afa4780d18.webp"
+                  src="./81765af6-3c91-497b-a5e7-68afa4780d18.webp"
+                  alt="Portfolio artwork placeholder"
                   id="iwfc6"
                   class="w-full h-auto"
               /></a>
@@ -323,8 +269,8 @@
                 id="is0cg-3"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/999a4c87-3c12-46a5-bf64-207c7e485a58.webp"
+                  src="./999a4c87-3c12-46a5-bf64-207c7e485a58.webp"
+                  alt="Portfolio artwork placeholder"
                   id="il58l"
                   class="w-full h-auto"
               /></a>
@@ -337,8 +283,8 @@
                 id="is0cg-7-2"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/7e6a8a35-fd54-4141-8078-f10b806c9e73.webp"
+                  src="./7e6a8a35-fd54-4141-8078-f10b806c9e73.webp"
+                  alt="Portfolio artwork placeholder"
                   id="iklgc"
                   class="w-full h-auto"
               /></a>
@@ -351,8 +297,8 @@
                 id="is0cg-4-2"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/e3b7b95e-9c30-4ba9-a3c2-06c74810a859.webp"
+                  src="./e3b7b95e-9c30-4ba9-a3c2-06c74810a859.webp"
+                  alt="Portfolio artwork placeholder"
                   id="iwkf4"
                   class="w-full h-auto"
               /></a>
@@ -365,8 +311,8 @@
                 id="is0cg"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/dfb5ea3a-eab0-413c-93b4-adcdf4290c4e.webp"
+                  src="./dfb5ea3a-eab0-413c-93b4-adcdf4290c4e.webp"
+                  alt="Portfolio artwork placeholder"
                   id="ix4if"
                   class="w-full h-auto"
               /></a>
@@ -379,8 +325,8 @@
                 id="is0cg-6"
                 data-swebsy-lightbox-id="lbx-280a6c9f"
                 ><img
-                  alt=""
-                  src="assets/3d3d8619-21f6-4c95-9081-9cc00e1b3a91.webp"
+                  src="./3d3d8619-21f6-4c95-9081-9cc00e1b3a91.webp"
+                  alt="Portfolio artwork placeholder"
                   id="ivlrj"
                   class="w-full h-auto"
               /></a>
@@ -393,53 +339,34 @@
                 id="i1ult"
                 data-swebsy-lightbox-id="lbx-d3e16114"
                 ><img
-                  alt=""
-                  src="assets/a6b99ea4-9367-49af-ba6f-ab6c6ce75adf.webp"
+                  src="./a6b99ea4-9367-49af-ba6f-ab6c6ce75adf.webp"
+                  alt="Portfolio artwork placeholder"
                   id="ivv28"
                   class="w-full h-auto"
               /></a>
             </div>
           </div>
         </div>
+        </div>
       </div>
-      <div id="igipo">
+      <div id="contact">
         <div
           data-swebsy-block-id="contact-cta"
-          data-swebsy-block='{"tags":["cta","contact"],"description":"Bold bordered contact CTA with a large work-with-me heading and prominent studio email address.","quality":2,"title":"Bordered email call"}'
+          data-swebsy-block='{"tags":["cta","contact"],"description":"A bordered contact section with a prominent heading.","quality":2,"title":"Contact"}'
           id="i6tju-2"
           class="dark:bg-red-900 bg-danger-light border-red-800 xl:mt-24 mt-6 p-4 xl:p-24 dark:text-muted"
         >
-          <h1 id="io77h" class="md:text-5xl text-2xl">work with me</h1>
+          <h1 id="io77h" class="md:text-5xl text-2xl">Contact</h1>
           <p id="ikelu" class="text-lg lg:text-3xl">
-            email: hello@ateliernorth.studio
+            Contact details will be added here.
           </p>
         </div>
         <p id="iclu7" class="my-8 xl:my-24 dark:text-muted">
-          Atelier North © 2026
+          Alyssa Christine Art © 2026
         </p>
       </div>
     </div>
+  <script src="./lightbox.js" defer></script>
+  <script src="./swebsy-components.afcbae0931.js" defer></script>
   </body>
-  <script src="./js/swebsy-components.afcbae0931.js" defer></script>
-  <a
-    href="https://swebsy.com?utm_source=badge&utm_medium=referral"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="swebsy-badge"
-    aria-label="Made with Swebsy"
-    ><svg
-      class="swebsy-badge-mark"
-      width="14"
-      height="14"
-      viewBox="0 0 128 128"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <path class="swebsy-badge-mark-outer" d="M128 64L0 0L0 128L128 64Z" />
-      <path
-        class="swebsy-badge-mark-inner"
-        d="M75 63.5L26 39L26 88L75 63.5Z"
-      /></svg
-    ><span class="swebsy-badge-text">Swebsy</span></a
-  >
 </html>
