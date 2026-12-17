@@ -109,6 +109,19 @@ a:hover {
   color: #493b32;
 }
 
+.navbar [data-icon-name] {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.navbar [data-icon-name] svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .navbar-toggler:focus-visible,
 a:focus-visible,
 button:focus-visible {
